@@ -1,12 +1,14 @@
 # 👋 About Me
 
-Hi, I'm **Mahesh Kolapalli**!
+Hi, I'm Mahesh Kolapalli!
 
-I am a technology enthusiast with a growing focus on **Cloud Computing, AWS, DevOps, Linux, Python, and Automation**. I enjoy exploring modern technologies, understanding how cloud-based applications work, and developing practical solutions through hands-on projects.
+I'm a Multi-Cloud DevOps Engineer with hands-on experience in cloud computing, infrastructure automation, CI/CD pipelines, containerization, orchestration, and cloud infrastructure management.
 
-My GitHub repositories reflect my interest in cloud services, Linux administration, API integration, programming, and software development practices.
+I enjoy designing automated deployment workflows, managing cloud infrastructure, implementing Infrastructure as Code (IaC), and improving application delivery through modern DevOps practices.
 
-I am passionate about continuous learning, troubleshooting technical challenges, and improving my knowledge of cloud infrastructure and automation.
+My technical experience includes working with AWS, Docker, Kubernetes, Jenkins, Terraform, Ansible, Linux, Python, Bash, Git, and GitHub Actions.
+
+I am passionate about building scalable, reliable, secure, and automated infrastructure across multi-cloud environments.
 
 ## 🧑‍💻 Technical Experience & Hands-on Projects
 
@@ -49,16 +51,29 @@ My interests include:
 
 ## 🧠 Core Expertise & Technical Interests
 
-- AWS Cloud Computing
-- Serverless Computing
-- AWS Lambda & DynamoDB
-- Linux Administration
-- Python Programming
-- Git & GitHub
-- API Integration
-- Cloud Infrastructure
-- DevOps Fundamentals
-- Automation & Troubleshooting
+Multi-Cloud Infrastructure & DevOps
+
+CI/CD Pipeline Development
+
+Infrastructure as Code (Terraform)
+
+Configuration Management (Ansible)
+
+Containerization (Docker)
+
+Container Orchestration (Kubernetes)
+
+AWS Cloud Services & Serverless Computing
+
+Linux System Administration
+
+Python & Shell Scripting
+
+Monitoring & Observability
+
+Git-Based Development Workflows
+
+DevOps Automation & Troubleshooting
 
 ## 🚀 Featured GitHub Projects
 
@@ -79,13 +94,53 @@ A Python-associated repository for exploring programming and version-control wor
 
 ## 💻 Tech Stack
 
+## 💻 Tech Stack
+
+### ☁️ Multi-Cloud Platforms
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge)
+![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+
+### ☁️ AWS Services
+![EC2](https://img.shields.io/badge/Amazon_EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)
+![S3](https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
+![Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white)
 ![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![IAM](https://img.shields.io/badge/AWS_IAM-DD344C?style=for-the-badge)
+![VPC](https://img.shields.io/badge/AWS_VPC-FF9900?style=for-the-badge)
+![EKS](https://img.shields.io/badge/Amazon_EKS-FF9900?style=for-the-badge&logo=amazoneks&logoColor=white)
+![ECS](https://img.shields.io/badge/Amazon_ECS-FF9900?style=for-the-badge&logo=amazonecs&logoColor=white)
+
+### ♾️ DevOps & CI/CD
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+
+### 🐳 Containers & Orchestration
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
+
+### 🏗️ Infrastructure as Code & Automation
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
+
+### 🐧 Programming & Operating Systems
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Shell Scripting](https://img.shields.io/badge/Shell_Scripting-121011?style=for-the-badge&logo=gnubash&logoColor=white)
+
+### 📊 Monitoring & Observability
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![CloudWatch](https://img.shields.io/badge/AWS_CloudWatch-FF4F8B?style=for-the-badge&logo=amazoncloudwatch&logoColor=white)
+
+### 🔧 Version Control
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+
 
 ## 🌱 Currently Exploring
 
