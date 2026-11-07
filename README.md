@@ -1,14 +1,23 @@
 # 👋 About Me
 
-Hi, I'm Mahesh Kolapalli!
+👋 Hi, I'm Mahesh Kolapalli
+Multi-Cloud DevOps Engineer
 
-I'm a Multi-Cloud DevOps Engineer with hands-on experience in cloud computing, infrastructure automation, CI/CD pipelines, containerization, orchestration, and cloud infrastructure management.
+I work with cloud infrastructure, CI/CD automation, containerization, Infrastructure as Code, and monitoring.
 
-I enjoy designing automated deployment workflows, managing cloud infrastructure, implementing Infrastructure as Code (IaC), and improving application delivery through modern DevOps practices.
+☁️ Multi-Cloud: AWS, Azure, GCP
 
-My technical experience includes working with AWS, Docker, Kubernetes, Jenkins, Terraform, Ansible, Linux, Python, Bash, Git, and GitHub Actions.
+♾️ DevOps: Jenkins, GitHub Actions, Docker, Kubernetes
 
-I am passionate about building scalable, reliable, secure, and automated infrastructure across multi-cloud environments.
+🏗️ Infrastructure as Code: Terraform, Ansible
+
+🐧 Scripting: Linux, Python, Bash
+
+📊 Monitoring: Prometheus, Grafana, CloudWatch
+
+🚀 Featured Projects
+
+Terraform Infrastructure | Kubernetes Deployments | CI/CD Pipelines | Cloud Monitoring
 
 ## 🧑‍💻 Technical Experience & Hands-on Projects
 
