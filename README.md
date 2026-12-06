@@ -1,9 +1,18 @@
 # 👋 About Me
 
 👋 Hi, I'm Mahesh Kolapalli
+
 Multi-Cloud DevOps Engineer
 
 I work with cloud infrastructure, CI/CD automation, containerization, Infrastructure as Code, and monitoring.
+
+🔎 Open to full-time Cloud Engineer and DevOps Engineer roles in Ireland (Dublin preferred; on-site, hybrid or remote). Available to join immediately.
+
+🎓 Certifications: AWS Certified Solutions Architect – Associate • Certified Kubernetes Administrator (CKA) • Docker Certified Associate • Microsoft Azure Fundamentals
+
+🎓 Education: MSc Data Analytics, National College of Ireland (2026)
+
+📫 Connect: [LinkedIn](https://www.linkedin.com/in/kolapallimahesh)
 
 ☁️ Multi-Cloud: AWS, Azure, GCP
 
